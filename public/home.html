@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emp Reg Form</title>
+</head>
+<body>
+     <center>
+        <h1>Welcome to employee reg portal</h1><br />
+        <form action="http://localhost:8080/p_postemp" method="post">
+            <table style="font-size: large ;text-align: center; border-radius: 10px;border: 2px; border-style: groove;">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th></th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Enter id</td>
+                        <td><input type="number" required="true" name="id" placeholder="Enter id" /></td>
+                    </tr>
+                    <tr>
+                        <td>Enter name</td>
+                        <td><input type="text" required="true" name="username" placeholder="Enter name" /></td>
+                    </tr>
+                     <tr>
+                        <td>Enter Email</td>
+                        <td><input type="email" required="true" name="email" placeholder="Enter email" /></td>
+                    </tr>
+                     <tr>
+                        <td>Enter mobile</td>
+                        <td><input type="text" required="true" name="mobile" placeholder="Enter mobile" /></td>
+                    </tr>
+
+                    <tr>
+                        <td><input type="submit" style="background-color: black; color: yellow;" value="Register Login" /></td>
+                        <td><input type="reset" style="background-color: black; color: yellow;"  value="Cancel" /></td>
+                    </tr>
+                </tbody>
+            </table>
+        </form>
+    </center>
+</body>
+</html>
